@@ -1,0 +1,12 @@
+name: "mpc-clf-cbf"
+
+services:
+  dev-container:
+    build:
+      context: ..
+      dockerfile: .docker/Dockerfile
+    image: mpc-clf-cbf-local
+    stdin_open: true
+    tty: true
+    volumes:
+      - ../:/usr/src/mpc-clf-cbf/

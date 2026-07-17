@@ -1,0 +1,81 @@
+.idea/
+.vscode
+py_src/config_json/
+__pycache__/
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# subdirectories to ignore
+cmake-build-debug/
+cmake-build-release/
+build/
+dist/
+*.egg-info/
+lib/spawner/config_json/
+experiments/instances/results/
+
+# CMake .gitignore template
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# ROS
+.catkin_workspace
+devel/
+src/logs/
+src/build/
+src/bin/
+src/lib/
+
+*.bin
+
+# Python 
+.venv/
+venv/
+
+tmp*/
+**/tmp*/
+summary_stats/
+
+docs/
+
+workspace/experiments/results_new
